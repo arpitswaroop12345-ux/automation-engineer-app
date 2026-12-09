@@ -1,0 +1,67 @@
+# Photo credits
+
+All photos are from Wikimedia Commons under the licence shown. They were resized and cropped to 800 x 600 for the app.
+
+- `part_mcb.jpg`: File:RCCB and Miniature Circuit Breaker..jpg by Balurbala, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:RCCB_and_Miniature_Circuit_Breaker..jpg
+- `part_mpcb.jpg`: File:Siemens MPCB.jpg by Sarah Adrita, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Siemens_MPCB.jpg
+- `part_overload.jpg`: File:GE MTO3N.JPG by Dmitry G, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:GE_MTO3N.JPG
+- `part_rccb.jpg`: File:Moeller Xpole PXF-40-4-003-A-2288.jpg by Raimond Spekking, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Moeller_Xpole_PXF-40-4-003-A-2288.jpg
+- `part_fuse.jpg`: File:Dornbirn-Knife fuses-NH 02 250A-02ASD.jpg by Asurnipal, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Dornbirn-Knife_fuses-NH_02_250A-02ASD.jpg
+- `part_contactor.jpg`: File:Contactor DIN IEK.jpg by Kae, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Contactor_DIN_IEK.jpg
+- `part_relay.jpg`: File:Reles Multitension.jpg by RELAYGO, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Reles_Multitension.jpg
+- `part_estop.jpg`: File:Emergency stop button on a HAAS CNC.jpg by Flygklubben, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Emergency_stop_button_on_a_HAAS_CNC.jpg
+- `part_pilotlamp.jpg`: File:2013-09-15 11-33-37 E 10 PZB Leuchtmelder.jpg by Manuel Schneider, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:2013-09-15_11-33-37_E_10_PZB_Leuchtmelder.jpg
+- `part_selector.jpg`: File:Selector switch.jpg by Balurbala, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Selector_switch.jpg
+- `part_inductive.jpg`: File:Inductive Proximity Switch.jpg by IP83, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Inductive_Proximity_Switch.jpg
+- `part_capacitive.jpg`: File:Capacitiv Proximity Switch.jpg by IP83, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Capacitiv_Proximity_Switch.jpg
+- `part_photoelectric.jpg`: File:SICK WL12G-3B2531 Photoelectric reflex switch angled upright.png by Lucasbosch, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:SICK_WL12G-3B2531_Photoelectric_reflex_switch_angled_upright.png
+- `part_limitswitch.jpg`: File:Eindschakelaar op de Mallegatsluis in Gouda.JPG by S.J. de Waard, CC BY 2.5. https://commons.wikimedia.org/wiki/File:Eindschakelaar_op_de_Mallegatsluis_in_Gouda.JPG
+- `part_pt100.jpg`: File:3 wire PT100 Sensor.jpg by Suyash Dwivedi, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:3_wire_PT100_Sensor.jpg
+- `part_pressure.jpg`: File:Pressure transmitter SIEMENS.jpg by ZianMan, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Pressure_transmitter_SIEMENS.jpg
+- `part_encoder.jpg`: File:Rotary encoder.jpg by Joao Paulo Chagas, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Rotary_encoder.jpg
+- `part_smps.jpg`: File:24V DC power supply din mount 2.5A.jpg by Mithilrkadam, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:24V_DC_power_supply_din_mount_2.5A.jpg
+- `part_vfd.jpg`: File:Variable Frequency Drive (VFD) - 3.jpeg by Suyash.dwivedi, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Variable_Frequency_Drive_(VFD)_-_3.jpeg
+- `part_plc.jpg`: File:BMA Automation Allen Bradley PLC 3.JPG by Elmschrat Coaching-Blog, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:BMA_Automation_Allen_Bradley_PLC_3.JPG
+- `part_gearbox.jpg`: File:Stirnradgetriebe dreistufig.jpg by Lüt, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Stirnradgetriebe_dreistufig.jpg
+- `part_spurgear.jpg`: File:Engrenages 2.jpg by Bachelot Pierre J-P, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Engrenages_2.jpg
+- `part_chain.jpg`: File:Barßel - Moor- und Fehnmuseum - Großer Strenge-Bagger 19 ies.jpg by Frank Vincentz, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Bar%C3%9Fel_-_Moor-_und_Fehnmuseum_-_Gro%C3%9Fer_Strenge-Bagger_19_ies.jpg
+- `part_timingbelt.jpg`: File:Kaffeemaschine 2.0 Zahnriemen1 Antrieb ICEBE B25.jpg by Best Tech Nick 25, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Kaffeemaschine_2.0_Zahnriemen1_Antrieb_ICEBE_B25.jpg
+- `part_coupling.jpg`: File:JawConcept.jpg by Aruland, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:JawConcept.jpg
+- `part_bearing.jpg`: File:1984 deep groove ball bearing UR 6304 made in Czechoslovakia by ZKL.jpg by R. Henrik Nilsson, CC BY 4.0. https://commons.wikimedia.org/wiki/File:1984_deep_groove_ball_bearing_UR_6304_made_in_Czechoslovakia_by_ZKL.jpg
+- `part_linearguide.jpg`: File:Mono Rail.jpg by Rollon91, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Mono_Rail.jpg
+- `part_ballscrew.jpg`: File:BallScrewNut-showing-balls-recirculating-tubes.jpg by No machine-readable author provided. Graibeard assumed (base, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:BallScrewNut-showing-balls-recirculating-tubes.jpg
+- `part_pneucylinder.jpg`: File:Pneumatic cylinder.jpg by Grummelbacke, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Pneumatic_cylinder.jpg
+- `part_valve52.jpg`: File:Innenleben eines Astronauten, pneumatic control unit.jpg by Blonder1984, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Innenleben_eines_Astronauten,_pneumatic_control_unit.jpg
+- `mat_steel.jpg`: File:Steel beams stacked beside a building in a construction yard.jpg by Shixart1985, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Steel_beams_stacked_beside_a_building_in_a_construction_yard.jpg
+- `mat_stainless.jpg`: File:Stainless pipe weld joints.jpg by Flattrackers and Caferacers Parts and bikebuilds, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Stainless_pipe_weld_joints.jpg
+- `mat_aluminium.jpg`: File:Strangkkp.jpg by Ulfbastel, Public domain. https://commons.wikimedia.org/wiki/File:Strangkkp.jpg
+- `mat_plastics.jpg`: File:Gears 5625.JPG by Biswarup Ganguly, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Gears_5625.JPG
+- `fab_pressbrake.jpg`: File:Mes en groef van een kantbank.jpg by Contour, CC0. https://commons.wikimedia.org/wiki/File:Mes_en_groef_van_een_kantbank.jpg
+- `fab_welding.jpg`: File:Migpipe.jpg by Weldscientist, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Migpipe.jpg
+- `fab_sections.jpg`: File:Structural-steel-icons.jpg by William Perry of Mercury Business Development, Public domain. https://commons.wikimedia.org/wiki/File:Structural-steel-icons.jpg
+- `mach_turning.jpg`: File:Lathe Boring.jpg by David English, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lathe_Boring.jpg
+- `mach_milling.jpg`: File:CNC milling machine.jpg by Impressionmanufacturer, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:CNC_milling_machine.jpg
+- `mach_drilling.jpg`: File:Induction motor drill press.jpg by Hardyplants, CC0. https://commons.wikimedia.org/wiki/File:Induction_motor_drill_press.jpg
+- `cut_laser.jpg`: File:Laserkop van Amada FO-4020NT 4kW, industriële laser.jpg by Contour, CC0. https://commons.wikimedia.org/wiki/File:Laserkop_van_Amada_FO-4020NT_4kW,_industri%C3%ABle_laser.jpg
+- `cut_plasma.jpg`: File:Cnc plasma cutting.jpg by Devaes at English Wikipedia / (Original text: Devaes), CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Cnc_plasma_cutting.jpg
+- `cut_waterjet.jpg`: File:Waterjet-cutting-close-up.jpg by Waterjetter09, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Waterjet-cutting-close-up.jpg
+- `treat_galvanised.jpg`: File:Galvanized surface.jpg by The original uploader was Splarka at English Wikipedia., Public domain. https://commons.wikimedia.org/wiki/File:Galvanized_surface.jpg
+- `treat_anodised.jpg`: File:Cheap carabiners.JPG by User:Polyparadigm, Public domain. https://commons.wikimedia.org/wiki/File:Cheap_carabiners.JPG
+- `test_tensile.jpg`: File:Inspekt desk 50kN IMGP8563.jpg by Smial, CC BY-SA 2.0 de. https://commons.wikimedia.org/wiki/File:Inspekt_desk_50kN_IMGP8563.jpg
+- `test_hardness.jpg`: File:Rockwell hardness tester 001.jpg by Three-quarter-ten, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Rockwell_hardness_tester_001.jpg
+- `comp_resistor.jpg`: File:Electronic-Axial-Lead-Resistors-Array.jpg by Evan-Amos, Public domain. https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg
+- `comp_capacitor.jpg`: File:Electrolytic capacitors-P1090328.JPG by Elcap, CC0. https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG
+- `comp_inductor.jpg`: File:Inductors 1 (437341411).jpg by Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Inductors_1_(437341411).jpg
+- `comp_transistor.jpg`: File:Transistorer (cropped).jpg by Mister rf at English Wikipedia, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Transistorer_(cropped).jpg
+- `safe_megger.jpg`: File:WWII Megger.jpg by Christopher Michael Box (Chris Box), CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:WWII_Megger.jpg
+- `safe_loto.jpg`: File:Power Lockout (13421721974).jpg by darkday from Brisbane, Australia, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Power_Lockout_(13421721974).jpg
+- `meter_multimeter.jpg`: File:2017 Cyfrowy miernik uniwersalny.jpg by Jacek Halicki, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2017_Cyfrowy_miernik_uniwersalny.jpg
+- `meter_clamp.jpg`: File:Clampmeter Fluke 337.jpg by Harke, Public domain. https://commons.wikimedia.org/wiki/File:Clampmeter_Fluke_337.jpg
+- `panel_cabinet.jpg`: File:M1M3 Cabinet Delivery to CAID (rubin-20180518-101300).jpg by Rubin Observatory/NSF/AURA, CC BY 4.0. https://commons.wikimedia.org/wiki/File:M1M3_Cabinet_Delivery_to_CAID_(rubin-20180518-101300).jpg
+- `motor_cutaway.jpg`: File:TMW 50906 Schnittmodell einer Drehstrommaschine (Asynchronmaschine).jpg by Technisches Museum Wien (Tmw11w1), Public domain. https://commons.wikimedia.org/wiki/File:TMW_50906_Schnittmodell_einer_Drehstrommaschine_(Asynchronmaschine).jpg
+- `auto_line.jpg`: File:BMW Leipzig MEDIA 050719 Download Karosseriebau max.jpg by BMW Werk Leipzig, CC BY-SA 2.0 de. https://commons.wikimedia.org/wiki/File:BMW_Leipzig_MEDIA_050719_Download_Karosseriebau_max.jpg
+- `press_gauge.jpg`: File:MAXIMATOR-High-Pressure-Manometer-01a.jpg by CEphoto, Uwe Aranas, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:MAXIMATOR-High-Pressure-Manometer-01a.jpg
+- `part_terminals.jpg`: File:Terminal block make Phoenix type FL IL 24 BK-PN-PAC.JPG by S.J. de Waard, CC BY 2.5. https://commons.wikimedia.org/wiki/File:Terminal_block_make_Phoenix_type_FL_IL_24_BK-PN-PAC.JPG
+- `mach_grinding.jpg`: File:SurfaceGrinder-Proth-insetMagChuck.jpg by Graibeard, CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:SurfaceGrinder-Proth-insetMagChuck.jpg
+- `comp_diode.jpg`: File:HP5082-2800.jpg by Mister rf, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:HP5082-2800.jpg
+- `part_hydraulic.jpg`: File:Mill style cylinder,hydraulic cylinders.JPG by Rstom03, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Mill_style_cylinder,hydraulic_cylinders.JPG

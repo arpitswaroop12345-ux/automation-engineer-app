@@ -1,0 +1,122 @@
+rules_version = '2';
+
+// Who can read and write what in the app's database.
+// - Learning content (modules, lessons, parts): any signed-in user can read; only the admin can change it.
+// - users/{uid}: each user reads and writes only their own profile and progress,
+//   but cannot give themselves a paid plan or the admin role.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn()
+        && request.auth.token.email == 'arpitswaroop12345@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    match /modules/{moduleId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /lessons/{lessonId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /parts/{partId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // config/feedback: { testers: [e-mails] } — who may send bug reports and feedback.
+    match /config/{docId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    function isTester() {
+      return signedIn()
+        && request.auth.token.email is string
+        && request.auth.token.email.lower()
+           in get(/databases/$(database)/documents/config/feedback).data.get('testers', []);
+    }
+
+    // feedback/{id}: reports from testers. Testers can only create their own; only the admin reads them.
+    match /feedback/{reportId} {
+      allow create: if (isAdmin() || isTester())
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.type in ['bug', 'wrong-info', 'suggestion']
+        && request.resource.data.status == 'new'
+        && request.resource.data.text is string
+        && request.resource.data.text.size() <= 2000
+        && request.resource.data.shot.size() < 950000;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // proRequests/{uid}: a user's request for Pro access (tester builds). The user may create it,
+    // or ask again after a rejection; only the admin approves (and sets users/{uid}.plan).
+    match /proRequests/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.uid == uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.note is string
+        && request.resource.data.note.size() <= 300;
+      allow update: if signedIn() && request.auth.uid == uid
+        && resource.data.status == 'rejected'
+        && request.resource.data.uid == uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.note is string
+        && request.resource.data.note.size() <= 300;
+      allow update, delete: if isAdmin();
+    }
+
+    // quizBank/{id}: AI-made quiz questions, saved so they can be reused instead of asking the AI again.
+    // A learner may add a well-formed question, but it starts unapproved: only its maker sees it until the
+    // admin checks the answer and approves it (tool/quizbank.js). So nobody can slip a question with a wrong
+    // "correct" answer to other learners. Only the admin may change or delete a question.
+    match /quizBank/{qid} {
+      allow read: if signedIn()
+        && (resource.data.approved == true
+            || resource.data.by == request.auth.uid
+            || isAdmin());
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['lessonId', 'lang', 'question', 'options', 'correct', 'explanation', 'by', 'createdAt', 'approved'])
+        && request.resource.data.by == request.auth.uid
+        && request.resource.data.approved == false
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.lessonId is string && request.resource.data.lessonId.size() <= 40
+        && request.resource.data.lang in ['en', 'hi']
+        && request.resource.data.question is string && request.resource.data.question.size() <= 600
+        && request.resource.data.options is list && request.resource.data.options.size() >= 2 && request.resource.data.options.size() <= 5
+        && request.resource.data.correct is int && request.resource.data.correct >= 0 && request.resource.data.correct < request.resource.data.options.size()
+        && request.resource.data.explanation is string && request.resource.data.explanation.size() <= 800;
+      allow update, delete: if isAdmin();
+    }
+
+    // users/{uid}/quizSeen/{lessonId_lang}: ids of the quiz questions this user has already been shown.
+    match /users/{uid}/quizSeen/{docId} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+    }
+
+    // jobs/{id}: job posts found on job sites, with the link to apply there. Admin adds them.
+    match /jobs/{jobId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.get('plan', 'free') == 'free'
+        && !('role' in request.resource.data);
+      allow update: if signedIn() && request.auth.uid == uid
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['plan', 'role']);
+      allow update, delete: if isAdmin();
+    }
+  }
+}

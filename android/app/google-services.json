@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "977673787234",
+    "project_id": "automation-engineer-app",
+    "storage_bucket": "automation-engineer-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977673787234:android:ae6ea27f00f0a42de0be3b",
+        "android_client_info": {
+          "package_name": "com.automationapp.automation_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "977673787234-5iom9gbtqoj5cq4qd1tkl475jo1eoeon.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.automationapp.automation_app",
+            "certificate_hash": "cd1a188fb0e8bb0947fc374b886aa65e4ddac20c"
+          }
+        },
+        {
+          "client_id": "977673787234-k5bkhqlshtbqq5a4p01ug26chglq3dvo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.automationapp.automation_app",
+            "certificate_hash": "5c41e037245fe9d5343a106243fe6bdab41c17f7"
+          }
+        },
+        {
+          "client_id": "977673787234-qki1jknijg10kam4mgipebavoue08o7m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASNqBHDwm5VfMrq5xD1xhaPQJIR86oC-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "977673787234-qki1jknijg10kam4mgipebavoue08o7m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
